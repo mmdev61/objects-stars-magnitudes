@@ -711,7 +711,7 @@ function about() {
     <h3>Good to know</h3>
     <ul><li>Sizes are diameters, lengths or heights as listed in the app; many astronomical sizes are estimates and change with new research.</li><li>Pictures for the objects added in app version 1.20 are illustrations drawn in the same style, not photographs – they are tagged “Illustration”.</li><li>Favourites and quiz scores are saved only in your browser.</li></ul>
     <h3>Developer</h3>
-    <p>Mnet Telecom, Bangkok, Thailand · <a style="color:var(--accent2)" href="mailto:mnet2550@gmail.com">mnet2550@gmail.com</a> · <a style="color:var(--accent2)" target="_blank" rel="noopener" href="http://www.thaisunnah.net/munlin/spaces/">thaisunnah.net/munlin/spaces</a></p>
+    <p>Mnet Telecom, Bangkok, Thailand · <a style="color:var(--accent2)" href="mailto:mnet2550@gmail.com">mnet2550@gmail.com</a> · </p>
     <p><a class="btn primary" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/magnitude-units-objects-stars/id1401988615"> Get the iOS app</a></p>
     <h3>Keyboard shortcuts</h3>
     <p><span class="kbd">/</span> search · <span class="kbd">←</span> <span class="kbd">→</span> previous / next picture · <span class="kbd">+</span> <span class="kbd">−</span> zoom · <span class="kbd">0</span> reset · <span class="kbd">R</span> rotate · <span class="kbd">Esc</span> close</p>
